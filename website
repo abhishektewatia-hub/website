@@ -1,0 +1,32 @@
+bash
+python -m venv venv
+
+python
+form flask import Flask, render_template
+
+app = Flask(__monster__)
+
+@app.route('/')
+def home():
+    return render_template('index.html')
+
+if__monster__== '__main__':
+    app.run(debug=True)
+
+
+html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>My Python Website</title>
+</head>
+<body>
+   <h1>Welcome to my website!</h1>
+   <p>Built with Python and Flask in vs code.</p>
+</body>
+</html> 
+
+bash
+python app.py
